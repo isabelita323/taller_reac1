@@ -81,7 +81,7 @@ taller_reac1/
 ├── public/
 │   └── logo-1200x581.png        # Imagen usada en las capturas del manifiesto PWA
 ├── src/
-│   ├── assets/                  # Imágenes y logos
+│   ├── assets/             git pull origin main     # Imágenes y logos
 │   ├── features/
 │   │   ├── auth/
 │   │   │   └── components/

@@ -4,41 +4,43 @@ import { VitePWA } from 'vite-plugin-pwa'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base : 'taller_react1',
-  plugins: [react(), VitePWA({
-     registerType: 'autoUpdate',
+  base: '/taller_reac1/',
+  plugins: [
+    react(),
+    VitePWA({
+      registerType: 'autoUpdate',
       workbox: {
         globPatterns: ['**/*.{js,jsx,css,html,ico,png,svg}']
       },
-      includeAssets: ['favicon.svg','icons.svg'],
+      includeAssets: ['favicon.svg', 'icons.svg'],
       manifest: {
         name: 'Mi primera PWA',
         short_name: 'MyAppPWA',
         description: 'La mas fantastica app PWA del mundo',
-        scope: '/',
-        start_url: '/',
+        scope: '/taller_reac1/',
+        start_url: '/taller_reac1/',
         display: 'standalone',
         theme_color: '#ffffff',
 
         screenshots: [
           {
-            src: "logo-1200x581.png",
-            sizes: "1200x581",
-            type: "image/png",
-            form_factor: "narrow"
+            src: 'logo-1200x581.png',
+            sizes: '1200x581',
+            type: 'image/png',
+            form_factor: 'narrow'
           },
           {
-            src: "logo-1200x581.png",
-            sizes: "1200x581",
-            type: "image/png",
-            form_factor: "wide"
+            src: 'logo-1200x581.png',
+            sizes: '1200x581',
+            type: 'image/png',
+            form_factor: 'wide'
           }
         ],
         icons: [
           {
             src: 'favicon.svg',
-            sizes: '192x192',
-            type: 'image/png'
+            sizes: 'any',
+            type: 'image/svg+xml'
           },
           {
             src: 'pwa-512x512.png',
@@ -48,6 +50,5 @@ export default defineConfig({
         ]
       }
     })
-  ],
-
+  ]
 })
