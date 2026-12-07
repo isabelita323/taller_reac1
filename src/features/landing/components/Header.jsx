@@ -189,6 +189,17 @@ export const Header = () => {
 
               <li className="nav-item">
                 <NavLink
+                  to="/rickandmorty"
+                  className="nav-link px-3"
+                  style={linkStyle}
+                  onClick={() => setMenuOpen(false)}
+                >
+                  Rick and Morty
+                </NavLink>
+              </li>
+
+              <li className="nav-item">
+                <NavLink
                   to="/login"
                   className="nav-link px-3"
                   style={linkStyle}

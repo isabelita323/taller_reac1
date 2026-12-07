@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600&display=swap');
+
+/* ---------- Paleta ---------- */
+.rick-section {
+  --rick-bg: #fdf3f6;
+  --rick-surface: #ffffff;
+  --rick-text: #4a2c38;
+  --rick-muted: #8a6674;
+  --rick-accent: #d4628a;
+  --rick-accent-dark: #b84a72;
+  --rick-accent-soft: #f9dbe6;
+  --rick-border: #f0d3de;
+
+  background: var(--rick-bg);
+  color: var(--rick-text);
+  font-family: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  padding: 4rem 1.25rem 5rem;
+  min-height: 100vh;
+}
+
+/* ---------- Encabezado ---------- */
+.rick-header {
+  max-width: 640px;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.rick-subtitle {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.3rem 0.9rem;
+  background: var(--rick-accent-soft);
+  color: var(--rick-accent-dark);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.rick-header h1 {
+  margin: 0 0 0.75rem;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.1;
+  color: var(--rick-text);
+}
+
+.rick-description {
+  margin: 0;
+  color: var(--rick-muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* ---------- Buscador ---------- */
+.rick-search {
+  max-width: 520px;
+  margin: 0 auto 2.5rem;
+}
+
+.rick-search .form-control {
+  background: var(--rick-surface);
+  color: var(--rick-text);
+  border: 1px solid var(--rick-border);
+  border-radius: 999px;
+  padding: 0.8rem 1.4rem;
+  font-size: 1rem;
+  box-shadow: 0 2px 8px rgba(212, 98, 138, 0.08);
+}
+
+.rick-search .form-control::placeholder {
+  color: #b99aa7;
+}
+
+.rick-search .form-control:focus {
+  border-color: var(--rick-accent);
+  box-shadow: 0 0 0 4px rgba(212, 98, 138, 0.18);
+  outline: none;
+}
+
+/* ---------- Mensajes ---------- */
+.rick-message {
+  text-align: center;
+  padding: 3rem 0;
+  color: var(--rick-muted);
+}
+
+.rick-message .spinner-border {
+  color: var(--rick-accent) !important;
+  margin-bottom: 0.75rem;
+}
+
+.rick-error {
+  max-width: 520px;
+  margin: 2rem auto;
+  padding: 1rem 1.25rem;
+  text-align: center;
+  background: var(--rick-surface);
+  border: 1px solid var(--rick-border);
+  border-radius: 14px;
+  color: var(--rick-accent-dark);
+}
+
+/* ---------- Grid de tarjetas ---------- */
+.rick-grid {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.5rem;
+}
+
+.rick-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--rick-surface);
+  border: 1px solid var(--rick-border);
+  border-radius: 18px;
+  box-shadow: 0 6px 18px rgba(184, 74, 114, 0.08);
+}
+
+.rick-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: var(--rick-accent-soft);
+}
+
+.rick-card-body {
+  padding: 1.1rem 1.25rem 1.3rem;
+}
+
+.rick-card-body h2 {
+  margin: 0 0 0.75rem;
+  font-family: 'Fraunces', Georgia, serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+  line-height: 1.25;
+  color: var(--rick-text);
+}
+
+.rick-card-body p {
+  margin: 0 0 0.35rem;
+  font-size: 0.92rem;
+  line-height: 1.45;
+  color: var(--rick-muted);
+}
+
+.rick-card-body p:last-child {
+  margin-bottom: 0;
+}
+
+.rick-card-body strong {
+  color: var(--rick-text);
+  font-weight: 500;
+}
+
+/* ---------- Paginación ---------- */
+.rick-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-top: 3rem;
+  color: var(--rick-muted);
+}
+
+.rick-pagination .btn,
+.rick-pagination .btn-outline-info {
+  background: transparent;
+  color: var(--rick-accent-dark);
+  border: 1px solid var(--rick-accent);
+  border-radius: 999px;
+  padding: 0.5rem 1.4rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.rick-pagination .btn:hover:not(:disabled),
+.rick-pagination .btn-outline-info:hover:not(:disabled) {
+  background: var(--rick-accent);
+  color: #fff;
+  border-color: var(--rick-accent);
+}
+
+.rick-pagination .btn:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(212, 98, 138, 0.25);
+}
+
+.rick-pagination .btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 576px) {
+  .rick-section {
+    padding: 3rem 1rem 4rem;
+  }
+
+  .rick-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .rick-card-body {
+    padding: 0.9rem 0.9rem 1rem;
+  }
+
+  .rick-card-body h2 {
+    font-size: 1.05rem;
+  }
+}

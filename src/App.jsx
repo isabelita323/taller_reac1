@@ -6,6 +6,7 @@ import { Footer } from './features/landing/components/Footer'
 import { Header } from './features/landing/components/Header'
 import { Main } from './features/landing/components/Main'
 import Profile from './features/landing/components/Props'
+import Rickandmorty from './features/landing/components/Rickandmorty'
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Main />} />
         <Route path="/productos" element={<Main />} />
+        <Route path="/rickandmorty" element={<Rickandmorty />} />
         <Route path="/login" element={<Login />} />
         <Route path="/recuperar" element={<Recuperar />} />
         <Route path="/registro" element={<Registro />} />
