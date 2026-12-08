@@ -1,10 +1,19 @@
 # PASO ♡ — Tienda de calzado (Taller React 1)
 
+[![Ver demo](https://img.shields.io/badge/Ver%20demo-GitHub%20Pages-ff69b4?style=for-the-badge&logo=github)](https://isabelita323.github.io/taller_reac1/)
+
 Aplicación web de una tienda de calzado ficticia llamada **PASO**, desarrollada como taller práctico de **React**. Incluye una landing con catálogo filtrable, páginas de autenticación (login, registro y recuperación de contraseña) y está configurada como **PWA** (Progressive Web App) instalable.
 
 > Eslogan de la marca: *"Encuentra tu estilo, un paso a la vez"*.
 
+🌐 **Demo en vivo:** [https://isabelita323.github.io/taller_reac1/](https://isabelita323.github.io/taller_reac1/)
+
 ---
+
+## Demo
+
+La aplicación está desplegada en GitHub Pages:
+👉 https://isabelita323.github.io/taller_reac1/
 
 ## Características
 
@@ -39,7 +48,7 @@ Aplicación web de una tienda de calzado ficticia llamada **PASO**, desarrollada
 
 ```bash
 # 1. Clonar el repositorio
-git clone <URL-DEL-REPOSITORIO>
+git clone https://github.com/isabelita323/taller_reac1.git
 cd taller_reac1
 
 # 2. Instalar dependencias
@@ -62,6 +71,18 @@ La aplicación quedará disponible en la URL que indique Vite en la consola (nor
 
 > Para probar la PWA (service worker e instalación) usa `npm run build` seguido de `npm run preview`.
 
+## Despliegue en GitHub Pages
+
+El proyecto se publica en GitHub Pages dentro de la subcarpeta del repositorio, por eso `vite.config.js` define:
+
+```js
+base: '/taller_reac1/'
+```
+
+Además, `scope` y `start_url` del manifiesto PWA apuntan a `/taller_reac1/`. Si cambias el nombre del repositorio, actualiza estos valores.
+
+Sitio publicado: https://isabelita323.github.io/taller_reac1/
+
 ## Rutas de la aplicación
 
 | Ruta | Componente | Descripción |
@@ -81,7 +102,7 @@ taller_reac1/
 ├── public/
 │   └── logo-1200x581.png        # Imagen usada en las capturas del manifiesto PWA
 ├── src/
-│   ├── assets/             git pull origin main     # Imágenes y logos
+│   ├── assets/                  # Imágenes y logos
 │   ├── features/
 │   │   ├── auth/
 │   │   │   └── components/
@@ -122,7 +143,7 @@ Este proyecto es un taller académico, por lo que algunas partes son simulacione
 - La **suscripción al boletín** no envía el correo a ningún servicio.
 - Los **productos** están definidos como datos locales dentro de `Main.jsx` y las imágenes provienen de Unsplash.
 - No hay **carrito de compras** ni pasarela de pago.
-- Los **iconos de la PWA** (`favicon.svg` y `pwa-512x512.png`) están referenciados en `vite.config.js` y `index.html`, pero no se encuentran en la carpeta `public/`. Agrégalos para que la instalación de la PWA funcione correctamente.
+- Los **iconos de la PWA** (`favicon.svg` y `pwa-512x512.png`) están referenciados en `vite.config.js` y `index.html`, pero deben existir en la carpeta `public/` para que la instalación de la PWA funcione correctamente.
 
 ## Posibles mejoras
 
